@@ -56,8 +56,8 @@ Full-Stack Developer & AI/ML Enthusiast. I build clean, functional software — 
 <a href="https://instagram.com/samiksha___22">
 <img src="https://img.shields.io/badge/Instagram-samiksha___22-white?style=flat-square&logo=instagram&logoColor=E4405F&labelColor=white&color=black" alt="Instagram"/>
 </a>&nbsp;
-<a href="https://pin.it/5c8tftxpf">
-<img src="https://img.shields.io/badge/Pinterest-samiksha--22-white?style=flat-square&logo=pinterest&logoColor=E60023&labelColor=white&color=black" alt="Pinterest"/>
+<a href="[https://pin.it/5c8tftxpf](https://in.pinterest.com/samiksha120306/)">
+<img src="https://img.shields.io/badge/Pinterest-samiksha120306-white?style=flat-square&logo=pinterest&logoColor=E60023&labelColor=white&color=black" alt="Pinterest"/>
 </a>&nbsp;
 <a href="https://discord.com/users/samikshachavan12">
 <img src="https://img.shields.io/badge/Discord-samikshachavan12-white?style=flat-square&logo=discord&logoColor=5865F2&labelColor=white&color=black" alt="Discord"/>
